@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1758505832 source:c:\users\kapan\onedrive\escritorio\c\proyectoscguia1\main.c
+	<stdio.h>
+	<stdlib.h>
+	"converciones.h"
+
+1758506911 c:\users\kapan\onedrive\escritorio\c\proyectoscguia1\converciones.h
+
